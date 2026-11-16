@@ -1,5 +1,21 @@
 
-# PyMovieDb 
+
+<p align="center">
+  <img src="./assets/pymoviedb_logo.png"
+       alt="PyMovieDb Logo"
+       width="350">
+</p>
+
+<h1 align="center">PyMovieDb</h1>
+
+<p align="center">
+  A lightweight Python wrapper for IMDb.
+</p>
+
+
+
+
+<!-- # PyMovieDb  -->
 PyMovieDb is a python wrapper to represent the [IMDB](https://www.imdb.com) API. It helps you to get files i.e. Movies/TV-Series information from IMDB by scraping.
 
 PyMovieDb is:
