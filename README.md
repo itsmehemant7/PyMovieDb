@@ -6,8 +6,6 @@
        width="350">
 </p>
 
-<h1 align="center">PyMovieDb</h1>
-
 <p align="center">
   A lightweight Python wrapper for IMDb.
 </p>
